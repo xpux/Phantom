@@ -1,5 +1,5 @@
 # Phantom
-> Local EXIF metadata stripper. Drop your photos in, it removes GPS coordinates, camera info, timestamps and everything else before you share them.
+> Local EXIF metadata stripper(and viewer). Drop your photos in, it removes GPS coordinates, camera info, timestamps and everything else before you share them.
 
 No APIs. No uploads. Fully local.
 
